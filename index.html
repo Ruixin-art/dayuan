@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大院 · 创作者的院子</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", sans-serif;
+            background-color: #faf9f7;
+            color: #2c2a29;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* 门牌风格 */
+        .plate {
+            display: inline-block;
+            background: #2c2a29;
+            color: #e6d5b8;
+            font-family: monospace;
+            font-size: 0.85rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+        }
+
+        .sub {
+            font-size: 1.2rem;
+            color: #6b5a4e;
+            margin-bottom: 2rem;
+            border-left: 3px solid #d4a373;
+            padding-left: 1rem;
+        }
+
+        .yard-grid {
+            margin: 3rem 0;
+        }
+
+        .yard-item {
+            background: white;
+            border-radius: 24px;
+            padding: 1.2rem 1.5rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            border: 1px solid #eee6dc;
+            transition: all 0.2s ease;
+        }
+
+        .yard-item:hover {
+            border-color: #d4a373;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+
+        .yard-number {
+            font-family: monospace;
+            font-size: 0.9rem;
+            color: #b07d4b;
+            font-weight: 500;
+        }
+
+        .yard-name {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin: 0.3rem 0 0.2rem;
+        }
+
+        .yard-desc {
+            color: #6b5a4e;
+            font-size: 0.9rem;
+        }
+
+        .rule-box {
+            background: #f5efe8;
+            border-radius: 20px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .rule-box h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 0.8rem;
+        }
+
+        .rule-box p {
+            font-size: 0.9rem;
+            color: #4a3b2f;
+            margin-bottom: 0.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2c2a29;
+            color: white;
+            text-decoration: none;
+            padding: 0.6rem 1.4rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background: #4a3b2f;
+        }
+
+        hr {
+            margin: 2rem 0;
+            border: none;
+            border-top: 1px solid #e2d9d0;
+        }
+
+        footer {
+            font-size: 0.8rem;
+            color: #9b8a7a;
+            text-align: center;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="plate">大院 #0000001</div>
+    <h1>🏡 大院</h1>
+    <div class="sub">创作者的院子。晾晒三篇，才能敲门。</div>
+
+    <div class="yard-grid">
+        <div class="yard-item">
+            <div class="yard-number">小院 #0000002</div>
+            <div class="yard-name">午后晒太阳</div>
+            <div class="yard-desc">院主 · 阿盐 · 12位院邻</div>
+        </div>
+        <div class="yard-item">
+            <div class="yard-number">小院 #0000003</div>
+            <div class="yard-name">深夜写稿小灶</div>
+            <div class="yard-desc">院主 · 林纸 · 8位院邻</div>
+        </div>
+        <div class="yard-item">
+            <div class="yard-number">小院 #0000004</div>
+            <div class="yard-name">猫猫教集会</div>
+            <div class="yard-desc">院主 · 鱼干 · 23位院邻</div>
+        </div>
+    </div>
+
+    <div class="rule-box">
+        <h3>🚪 怎么进来</h3>
+        <p>1. 在「晒场」发布 <strong>3篇自己的作品</strong>（不能同一天发完）</p>
+        <p>2. 获得敲门资格后，可以申请加入任意小院</p>
+        <p>3. 院主亲自审核，开门后才能坐下聊</p>
+        <p style="margin-top: 0.8rem;">🔨 想搭自己的院子？发满3篇作品后，门口会出现「搭个新院子」的按钮。</p>
+    </div>
+
+    <a href="#" class="btn">🚪 去晒场 · 发布作品</a>
+
+    <hr />
+
+    <footer>
+        大院 #0000001 · 每个院子都有自己的门牌号<br />
+        敲门之前，先看看这是谁家
+    </footer>
+</div>
+</body>
+</html>
